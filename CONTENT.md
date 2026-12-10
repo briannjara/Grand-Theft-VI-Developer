@@ -4,7 +4,7 @@ Every word on the Grand Theft Developer page, section by section, in page order.
 
 **Page:** title "Grand Theft Developer · Njaramba, Full-Stack Developer". Description: "Portfolio of Njaramba, a full-stack developer in Kenya. Fan-made GTA VI-style portfolio. Not affiliated with Rockstar Games."
 
-**Navbar:** GTD monogram (links to the top), menu icon, pill "Hire Me".
+**Navbar:** BNM monogram (links to the top), menu icon, pill "Hire Me".
 
 **Hero**
 - Tagline (in the release date's place, two lines): "Full-stack developer" / "Booking spring 2027"
@@ -22,14 +22,14 @@ Every word on the Grand Theft Developer page, section by section, in page order.
 - Card 2 (the wide card, rooftop art): eyebrow "For new products"; title "Full-Stack / Builds"; text "Product, API and database, designed and shipped end to end, from the first sketch to production. Typically six to ten weeks."; button "Start a Project"
 
 **Miami, USA.**
-- Title: "Miami, USA."
+- Title: "Nairobi, KENYA."
 - Bio: "I'm Njaramba, a full-stack developer who has spent eight years building products for startups, agencies and teams that need to ship fast without breaking things. I work across the whole stack, from the interface people see to the API and database behind it, and I care about code the next developer will thank me for."
 
 **Four wide cards** (in this order, text alternating left and right, so each sits where its art leaves room)
 | Eyebrow | Title | Text | Button |
 |---|---|---|---|
-| Status | Open to Work | Available for freelance and contract work from spring 2027, remote or on site in Miami. | Hire Me |
-| Community | After Hours | When the deploy's done, I'm out with Miami's dev crowd: meetups, talks and the occasional late-night hackathon. | View All |
+| Status | Open to Work | Available for freelance and contract work from spring 2027, remote or on site in Nairobi. | Hire Me |
+| Community | After Hours | When the deploy's done, I'm out with Nairobi's dev crowd: meetups, talks and the occasional late-night hackathon. | View All |
 | Case Study | The Heist: Shipped in Six Weeks | How I rebuilt a booking platform's checkout and cut drop-offs by 31%. | Read the Case Study |
 | Personal | Off the Clock | Open-source contributor, weekend game jammer and the one who always brings the coffee to the meetup. | More About Me |
 
@@ -45,7 +45,7 @@ Every word on the Grand Theft Developer page, section by section, in page order.
 **Footer**
 - Logo
 - Pill (in the newsletter pill's place): "Build Your Own" / "Want a portfolio like this? Here's how it was built, step by step."
-- Socials: GitHub, LinkedIn, X, YouTube
+- Socials: GitHub(@briannjara), LinkedIn, X, Website(njaramba.com)
 - Links: Email, Résumé, Privacy
 - Badge (in the rating badge's place): "Rated D for Developer" / "Clean Code, Mild Refactoring, Frequent Coffee."
 - "© 2026 Grand Theft Developer." and the disclaimer

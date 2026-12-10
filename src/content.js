@@ -10,14 +10,14 @@ export const LINKS = {
   github: '#',
   linkedin: '#',
   x: '#',
-  youtube: '#',
+  website: '#',
   email: '#',
   resume: '#',
   privacy: '#',
 }
 
 export const navbar = {
-  brand: 'GTD',
+  brand: 'BNM',
   hire: 'Hire Me',
 }
 
@@ -37,7 +37,7 @@ export const meetTheDeveloper = {
     eyebrow: 'Watch',
     title: 'Ride Along',
     action: 'Play',
-    alt: 'Developer riding a sportbike through Miami',
+    alt: 'Developer riding a sportbike through Nairobi',
   },
   projects: [
     { eyebrow: 'AI', title: 'AI Book Assistant', image: 'card-1', alt: 'AI Book Assistant project artwork' },
@@ -63,7 +63,7 @@ export const services = {
 }
 
 export const miami = {
-  title: 'Miami, USA.',
+  title: 'Nairobi, KENYA.',
   bio: "I'm Njaramba, a full-stack developer who has spent eight years building products for startups, agencies and teams that need to ship fast without breaking things. I work across the whole stack, from the interface people see to the API and database behind it, and I care about code the next developer will thank me for.",
 }
 
@@ -71,18 +71,18 @@ export const highlights = [
   {
     eyebrow: 'Status',
     title: 'Open to Work',
-    description: 'Available for freelance and contract work from spring 2027, remote or on site in Miami.',
+    description: 'Available for freelance and contract work from spring 2027, remote or on site in Nairobi.',
     action: 'Hire Me',
     image: 'open-to-work',
-    alt: 'Sunset over the Miami coast',
+    alt: 'Sunset over the Nairobi coast',
   },
   {
     eyebrow: 'Community',
     title: 'After Hours',
-    description: "When the deploy's done, I'm out with Miami's dev crowd: meetups, talks and the occasional late-night hackathon.",
+    description: "When the deploy's done, I'm out with Nairobi's dev crowd: meetups, talks and the occasional late-night hackathon.",
     action: 'View All',
     image: 'after-hours',
-    alt: 'Miami nightlife after dark',
+    alt: 'Nairobi nightlife after dark',
   },
   {
     eyebrow: 'Case Study',
@@ -118,7 +118,7 @@ export const clients = {
       title: '“Incredibly fast, detail-oriented, and easy to work with.”',
       action: 'Read the Review',
       image: 'testimonial',
-      alt: 'A sample client review on a Miami postcard',
+      alt: 'A sample client review on a Nairobi postcard',
     },
   ],
 }
@@ -156,7 +156,7 @@ export const footer = {
     { label: 'GitHub', link: 'github' },
     { label: 'LinkedIn', link: 'linkedin' },
     { label: 'X', link: 'x' },
-    { label: 'YouTube', link: 'youtube' },
+    { label: 'Website', link: 'website' },
   ],
   links: [
     { label: 'Email', link: 'email' },

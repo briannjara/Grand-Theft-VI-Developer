@@ -119,7 +119,7 @@ This file is the only context that carries between prompts and sessions. Keep it
 
 ## Progress
 
-**Done:** full responsive page is in place. Updated the bio to Njaramba, matched the live cursor glow, and made scroll-scrubbed videos catch up to the latest scroll position after each seek. Desktop and phone checks found no horizontal overflow; both portrait video renditions loaded and scrubbed to the sampled scroll position.
+**Done:** full responsive page is in place. Updated the bio to Njaramba, matched the live cursor glow, and made scroll-scrubbed videos catch up to the latest scroll position after each seek. Desktop and phone checks found no horizontal overflow; both portrait video renditions loaded and scrubbed to the sampled scroll position. Synced the visible copy and footer social labels in `src/content.js` to `CONTENT.md`, including BNM, Nairobi copy, and Website.
 
 **In progress:** comparing section motion and artwork crops against the supplied recordings.
 
